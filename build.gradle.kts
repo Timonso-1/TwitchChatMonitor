@@ -1,6 +1,6 @@
 plugins {
-    kotlin("jvm") version "2.4.0"
-    kotlin("plugin.serialization") version "2.4.0"
+    kotlin("jvm") version "2.5.0"
+    kotlin("plugin.serialization") version "2.5.0"
     application
     id("com.gradleup.shadow") version "9.6.1"
 }
@@ -14,7 +14,7 @@ repositories {
 
 dependencies {
     // Twitch
-    implementation("com.github.twitch4j:twitch4j:1.25.0")
+    implementation("com.github.twitch4j:twitch4j:1.27.0")
 
     // Datenbank (MySQL + Connection Pool + Exposed ORM)
     implementation("org.jetbrains.exposed:exposed-core:0.61.0")
@@ -25,10 +25,10 @@ dependencies {
 
     // Config (.env + config.json)
     implementation("io.github.cdimascio:dotenv-kotlin:6.5.1")
-    implementation("org.jetbrains.kotlinx:kotlinx-serialization-json:1.9.0")
+    implementation("org.jetbrains.kotlinx:kotlinx-serialization-json:1.13.0")
 
     // Logging
-    implementation("ch.qos.logback:logback-classic:1.5.18")
+    implementation("ch.qos.logback:logback-classic:1.6.8")
 
     testImplementation(kotlin("test"))
 }
