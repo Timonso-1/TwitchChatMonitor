@@ -21,7 +21,7 @@ dependencies {
     implementation("org.jetbrains.exposed:exposed-jdbc:0.61.0")
     implementation("org.jetbrains.exposed:exposed-java-time:0.61.0")
     implementation("com.zaxxer:HikariCP:7.1.0")
-    implementation("com.mysql:mysql-connector-j:9.3.0")
+    implementation("com.mysql:mysql-connector-j:26.10.0")
 
     // Config (.env + config.json)
     implementation("io.github.cdimascio:dotenv-kotlin:6.5.1")
