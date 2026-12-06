@@ -5,7 +5,7 @@ plugins {
     id("com.gradleup.shadow") version "9.6.1"
 }
 
-group = "de.timonso"
+group = "dev.timonso"
 version = "1.0-SNAPSHOT"
 
 repositories {
