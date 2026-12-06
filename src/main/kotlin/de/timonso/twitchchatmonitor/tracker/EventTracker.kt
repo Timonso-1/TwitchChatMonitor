@@ -1,8 +1,8 @@
 package de.timonso.twitchchatmonitor.tracker
 
 import de.timonso.twitchchatmonitor.database.Events
-import org.jetbrains.exposed.sql.batchInsert
-import org.jetbrains.exposed.sql.transactions.transaction
+import org.jetbrains.exposed.v1.jdbc.batchInsert
+import org.jetbrains.exposed.v1.jdbc.transactions.transaction
 import java.time.Instant
 
 data class StreamEventRecord(
